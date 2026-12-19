@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Nirob Halder — Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mechanical Engineering department projects by Nirob Halder covering hydraulics, thermal energy, AutoCAD drafting, and workshop fabrication." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Shared Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Nirob Halder Home">
+        <span class="brand-mark">
+          <img src="nirob-header.jpg" alt="Nirob Halder" />
+        </span>
+        <span class="brand-text">
+          <span>Nirob Halder</span>
+          <span>Mechanical Dept.</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container reveal visible">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Mechanical Department Showcase
+        </span>
+        <h1>Department <span class="gradient-text">Projects &amp; Models</span></h1>
+        <p>
+          Academic models, technical drafting packs, and workshop builds from my Mechanical Engineering studies. Filter by area or click any card to view full details.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filters & Project Grid -->
+    <section class="section" style="padding-top: 1rem;">
+      <div class="container">
+        <div class="filter-bar reveal visible" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="hydraulics">Hydraulics</button>
+          <button type="button" class="filter-btn" data-filter="thermal">Thermal &amp; Energy</button>
+          <button type="button" class="filter-btn" data-filter="cad">CAD &amp; Design</button>
+          <button type="button" class="filter-btn" data-filter="workshop">Workshop</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Hydraulic Crane -->
+          <article
+            class="glass-card project-card reveal"
+            data-category="hydraulics"
+            data-category-label="Hydraulics & Fluid Mechanics"
+            data-title="Mini Hydraulic Lifting Arm Prototype"
+            data-description="A working classroom demonstration model built to apply Pascal's Law in fluid power transmission. Using interconnected hydraulic syringes, flexible tubing, and a pivoted wooden/aluminum arm frame, the model smoothly lifts and lowers light loads with minimal input force."
+            data-tools="Pascal's Law|Hydraulic Syringes|PVC Tubing|Aluminum Pivot|Protractor Scale"
+            data-highlights="Demonstrates force multiplication between small and large piston diameters|Three-axis articulated arm movement for lifting, tilting, and swinging|Measured load capacity and fluid pressure response across lift angles|Built as a practical fluid mechanics lab study model"
+          >
+            <div class="project-thumb thumb-hydraulics">
+              <span class="project-status">Academic Model</span>
+              <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="14" y="72" width="44" height="10" rx="3" />
+                <path d="M26 72V44l30-22 22 14" />
+                <path d="M32 62l22-18" stroke-dasharray="4 4" />
+                <circle cx="26" cy="44" r="5" />
+                <circle cx="56" cy="22" r="5" />
+                <path d="M78 36v20" />
+                <rect x="70" y="56" width="16" height="14" rx="2" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Hydraulics</span>
+              <h3>Mini Hydraulic Lifting Arm Prototype</h3>
+              <p>Fluid-power lifting arm model demonstrating Pascal's Law, controlled piston displacement, and mechanical advantage.</p>
+              <div class="project-tags">
+                <span class="tag">Fluid Power</span>
+                <span class="tag">Pascal's Law</span>
+                <span class="tag">Prototype</span>
+              </div>
+              <div class="project-footer">
+                <span style="font-size:0.8rem;color:var(--text-muted);">Dept. Lab Model</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AutoCAD Drafting Pack -->
+          <article
+            class="glass-card project-card reveal"
+            data-category="cad"
+            data-category-label="CAD & Technical Design"
+            data-title="2D Mechanical Parts Drafting Pack"
+            data-description="A collection of precision 2D technical drawings created during engineering drawing and CAD practice. Covers standardized orthographic views, section views, hidden lines, and accurate dimensioning for common machine components."
+            data-tools="AutoCAD 2D|Orthographic Projection|Section Views|Layering|Tolerance Notes"
+            data-highlights="Includes spur gear profile, flanged coupling, stepped shaft, and V-block drawings|Standard title blocks, centerlines, and millimeter dimensioning|Organized CAD layers for outlines, hidden edges, hatching, and annotations|Exported clean printable PDF blueprints for workshop reference"
+          >
+            <div class="project-thumb thumb-cad">
+              <span class="project-status">CAD Practice</span>
+              <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="14" y="16" width="68" height="64" rx="4" />
+                <circle cx="48" cy="48" r="18" />
+                <circle cx="48" cy="48" r="7" />
+                <path d="M48 22v10M48 64v10M22 48h10M64 48h10" />
+                <path d="M22 26h14M22 32h10" stroke-width="2" opacity="0.75" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">CAD &amp; Design</span>
+              <h3>2D Mechanical Parts Drafting Pack</h3>
+              <p>Standardized AutoCAD drawings featuring spur gears, stepped shafts, flange couplings, and multi-view machine parts.</p>
+              <div class="project-tags">
+                <span class="tag">AutoCAD</span>
+                <span class="tag">2D Drafting</span>
+                <span class="tag">Blueprints</span>
+              </div>
+              <div class="project-footer">
+                <span style="font-size:0.8rem;color:var(--text-muted);">Design Portfolio</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Solar Water Heating / Pump Concept -->
+          <article
+            class="glass-card project-card reveal"
+            data-category="thermal"
+            data-category-label="Thermal & Renewable Energy"
+            data-title="Solar Thermal Water Heating Collector"
+            data-description="An eco-friendly thermal energy concept model exploring how solar radiation can heat water inside insulated black-coated copper tubes before storing it in a simple overhead tank — ideal for low-cost domestic heating applications."
+            data-tools="Copper Coil Tubing|Insulated Collector Box|Matte Black Absorber|Acrylic Cover|Thermometer"
+            data-highlights="Studies heat transfer via radiation, conduction, and natural thermosyphon flow|Compares inlet vs. outlet water temperature under midday sunlight|Low-cost, electricity-free design suitable for rural and student demonstrations|Reinforces core Thermodynamics and Heat Transfer coursework"
+          >
+            <div class="project-thumb thumb-thermal">
+              <span class="project-status">Concept Model</span>
+              <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="48" cy="24" r="9" />
+                <path d="M48 8v3M48 37v3M32 24h3M61 24h3M37 13l2 2M57 33l2 2M59 13l-2 2M39 33l-2 2" />
+                <polygon points="18,74 34,48 78,48 62,74" />
+                <path d="M32 74l16-26M48 74l16-26" />
+                <path d="M18 82h60" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Thermal &amp; Energy</span>
+              <h3>Solar Thermal Water Heating Collector</h3>
+              <p>Flat-plate solar collector model studying renewable heat absorption, insulation, and natural water circulation.</p>
+              <div class="project-tags">
+                <span class="tag">Solar Energy</span>
+                <span class="tag">Heat Transfer</span>
+                <span class="tag">Green Tech</span>
+              </div>
+              <div class="project-footer">
+                <span style="font-size:0.8rem;color:var(--text-muted);">Energy Study</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Gear & Belt Drive Trainer -->
+          <article
+            class="glass-card project-card reveal"
+            data-category="cad"
+            data-category-label="Mechanisms & Power Transmission"
+            data-title="Gear & Belt Drive Mechanism Model"
+            data-description="A tabletop mechanical transmission demonstrator illustrating how rotational speed and torque change across meshing gears and pulley-belt pairs. Helps visualize gear ratios, directional reversal, and mechanical efficiency."
+            data-tools="Spur Gears|Pulley Wheels|V-Belt / Rubber Band|Shafts & Bearings|Base Frame"
+            data-highlights="Demonstrates speed reduction vs. torque increase across driver and driven wheels|Compares direct gear meshing with open and crossed belt drives|Hands-on calculation of velocity ratio (VR) and RPM measurements|Great study aid for Theory of Machines concepts"
+          >
+            <div class="project-thumb thumb-mechanism">
+              <span class="project-status">Study Model</span>
+              <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="34" cy="54" r="18" />
+                <circle cx="34" cy="54" r="6" />
+                <circle cx="66" cy="36" r="13" />
+                <circle cx="66" cy="36" r="4" />
+                <path d="M24 38l34-14M44 68l30-20" stroke-dasharray="4 4" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">CAD &amp; Design</span>
+              <h3>Gear &amp; Belt Drive Mechanism Model</h3>
+              <p>Interactive transmission setup comparing speed ratios, direction changes, and torque transfer using gears and pulleys.</p>
+              <div class="project-tags">
+                <span class="tag">Gear Ratio</span>
+                <span class="tag">Belt Drive</span>
+                <span class="tag">Mechanisms</span>
+              </div>
+              <div class="project-footer">
+                <span style="font-size:0.8rem;color:var(--text-muted);">Theory of Machines</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Workshop Sheet Metal Fabrication -->
+          <article
+            class="glass-card project-card reveal"
+            data-category="workshop"
+            data-category-label="Workshop & Fabrication"
+            data-title="Sheet Metal Tool Tray & Bracket Build"
+            data-description="A hands-on workshop fabrication exercise involving precision layout marking, shearing, bending, drilling, deburring, and joining mild steel sheet and flat bar stock into a durable tool organizer tray and mounting bracket."
+            data-tools="Vernier Caliper|Scriber & Try Square|Sheet Shear|Bench Vice|Drilling Machine"
+            data-highlights="Accurate layout development with bend allowance and hole-center marking|Clean 90-degree bends and rivet/tack-weld corner reinforcement|Safety-first workshop execution using PPE and proper clamping|Dimensional verification with steel rule and vernier caliper"
+          >
+            <div class="project-thumb thumb-workshop">
+              <span class="project-status">Workshop Job</span>
+              <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 58l14-24h32l14 24v16H18z" />
+                <path d="M18 58h60" />
+                <path d="M38 34V22h20v12" />
+                <circle cx="32" cy="66" r="2.5" fill="currentColor" />
+                <circle cx="64" cy="66" r="2.5" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Workshop</span>
+              <h3>Sheet Metal Tool Tray &amp; Bracket Build</h3>
+              <p>Fabricated mild steel organizer tray and bracket practicing precision layout, cutting, bending, drilling, and finishing.</p>
+              <div class="project-tags">
+                <span class="tag">Sheet Metal</span>
+                <span class="tag">Drilling</span>
+                <span class="tag">Bench Work</span>
+              </div>
+              <div class="project-footer">
+                <span style="font-size:0.8rem;color:var(--text-muted);">Machine Shop</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Mini Steam / Heat Engine Concept -->
+          <article
+            class="glass-card project-card reveal"
+            data-category="thermal"
+            data-category-label="Thermodynamics & Power"
+            data-title="Mini Heat-to-Motion Piston Engine Study"
+            data-description="An academic thermodynamics study examining how thermal energy expands a working fluid to drive a piston, connecting rod, and flywheel assembly — converting reciprocating motion into smooth rotational motion."
+            data-tools="Cylinder & Piston|Crankshaft|Connecting Rod|Flywheel|Thermodynamic Cycle Chart"
+            data-highlights="Illustrates expansion, compression, and flywheel inertia principles|Connects classroom PV diagrams to physical reciprocating hardware|Focuses on reducing friction losses and improving thermal sealing|Prepared as a visual seminar & lab presentation model"
+          >
+            <div class="project-thumb thumb-steam">
+              <span class="project-status">Thermo Study</span>
+              <svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="28" y="16" width="40" height="32" rx="4" />
+                <rect x="33" y="28" width="30" height="10" rx="2" fill="currentColor" fill-opacity="0.25" />
+                <line x1="48" y1="38" x2="48" y2="60" />
+                <circle cx="48" cy="70" r="14" />
+                <circle cx="48" cy="70" r="4" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Thermal &amp; Energy</span>
+              <h3>Mini Heat-to-Motion Piston Engine Study</h3>
+              <p>Thermodynamics study linking cylinder expansion, piston-crank mechanics, and flywheel rotation to real engine cycles.</p>
+              <div class="project-tags">
+                <span class="tag">Thermodynamics</span>
+                <span class="tag">Piston Crank</span>
+                <span class="tag">Engines</span>
+              </div>
+              <div class="project-footer">
+                <span style="font-size:0.8rem;color:var(--text-muted);">Heat Power Lab</span>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project>View Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <span id="modal-category" class="project-cat">Mechanical Engineering</span>
+      <h2 id="modal-title">Project Title</h2>
+      <p id="modal-desc" class="modal-desc"></p>
+
+      <div class="modal-section">
+        <h4>Tools &amp; Components</h4>
+        <div id="modal-tools" class="project-tags"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4>Key Highlights &amp; Learning Outcomes</h4>
+        <ul id="modal-highlights" class="modal-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Clean Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner" style="justify-content: center; text-align: center;">
+      <p class="footer-copy">
+        © <span data-year>2026</span> <strong>Nirob Halder</strong> • Mechanical Engineering Student, Faridpur Polytechnic Institute
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
